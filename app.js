@@ -1,6 +1,10 @@
 /* Circuito Náutico Ceará: site oficial do projeto. HTML + CSS + JS puro, three.js só na abertura. */
 (function () {
 'use strict';
+/* ao atualizar a página, sempre começa do topo (o navegador lembraria a posição da rolagem) */
+try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) { }
+if (!location.hash) scrollTo(0, 0);
+addEventListener('pageshow', e => { if (e.persisted && !location.hash) scrollTo(0, 0); });
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const Q = new URLSearchParams(location.search), TAU = Math.PI * 2;
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
