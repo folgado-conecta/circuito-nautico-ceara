@@ -232,3 +232,18 @@ body.pronto .topo{transform:none}
   .mini-gal{grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.2rem}
   .mini-gal button{aspect-ratio:1/1}
 }
+
+/* seja patrocinador */
+.seja{width:var(--w);margin:9rem auto 0;border-top:.15rem solid #ffffff22;padding-top:6rem}
+.seja h3{font-size:5.2rem;margin:.6rem 0 2rem}
+.seja-intro{font-size:1.8rem;opacity:.92;max-width:80rem;margin-bottom:1.2rem}
+.seja h4{font-family:var(--titulo);font-weight:400;text-transform:uppercase;font-size:2.4rem;letter-spacing:.04em;margin:3.6rem 0 1.6rem;color:var(--lima)}
+.seja-ben{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem 3rem}
+.seja-ben li,.cota li{position:relative;padding-left:2.2rem;font-size:1.6rem;line-height:1.4}
+.seja-ben li::before,.cota li::before{content:"";position:absolute;left:0;top:.55em;width:.9rem;height:.9rem;background:var(--lima);transform:rotate(45deg)}
+.cotas{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-bottom:3.6rem}
+.cota{border:.15rem solid #ffffff2a;border-radius:1rem;padding:2.6rem;background:#06112b66}
+.cota.premium{border-color:var(--lima);background:linear-gradient(160deg,#0f2a73,#0a1a4a);box-shadow:0 0 3rem #c6ea2a22}
+.cota h5{font-family:var(--titulo);font-weight:400;font-size:3rem;text-transform:uppercase;margin-bottom:1.4rem}
+.cota ul{list-style:none;display:grid;gap:1rem}
+@media (max-width:900px){.seja{margin-top:6rem;padding-top:4rem}.seja h3{font-size:3.8rem}.seja-ben,.cotas{grid-template-columns:1fr}.seja-intro{font-size:1.6rem}.seja-ben li,.cota li{font-size:1.5rem}}
