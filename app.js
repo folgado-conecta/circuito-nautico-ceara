@@ -47,7 +47,7 @@ const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s
   };
   const LIMA = '#c6ea2a', AZ = '#2a5bff';
   let modo = 'circuito', tm = 0, on = true; new IntersectionObserver(es => on = es[0].isIntersecting).observe(cv);
-  const bg = new Image(); bg.src = (window.__IMGS && window.__IMGS['img/fotos/e2-lago.webp']) || 'img/fotos/e2-lago.webp';
+  const bg = new Image(); bg.src = (window.__IMGS && window.__IMGS['img/fotos/e2-maos.webp']) || 'img/fotos/e2-maos.webp';
   const motoImg = new Image(); motoImg.src = window.MOTO || 'img/mascote.webp';
   function set(m) { modo = m; tm = 0; $$('.aba').forEach(a => a.classList.toggle('on', a.dataset.m === m)); leg.innerHTML = INFO[m].chips.map(c => '<span>' + c + '</span>').join(''); txt.style.opacity = 0; setTimeout(() => { txt.innerHTML = INFO[m].html; txt.style.opacity = 1; }, 200); }
   txt.style.transition = 'opacity .25s'; $$('.aba').forEach(a => a.addEventListener('click', () => set(a.dataset.m)));
@@ -100,7 +100,7 @@ const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s
   const sp = [], trF = [];
   function free(W, H) {
     if (bg.complete && bg.naturalWidth) { const r = Math.max(W / bg.naturalWidth, H / bg.naturalHeight), w = bg.naturalWidth * r, h = bg.naturalHeight * r; g.drawImage(bg, (W - w) / 2, (H - h) * .75, w, h); } else { g.fillStyle = '#0a2a6e'; g.fillRect(0, 0, W, H); }
-    g.fillStyle = 'rgba(4,12,36,.52)'; g.fillRect(0, 0, W, H);
+    g.fillStyle = 'rgba(4,12,36,.38)'; g.fillRect(0, 0, W, H);
     const wl = H * .62, T = 5.4, p = (tm % T) / T, x0 = W * .1, x1p = W * .9, hmax = H * .46;
     /* trajetória prevista */
     g.save(); g.setLineDash([8, 12]); g.strokeStyle = 'rgba(198,234,42,.5)'; g.lineWidth = 2; g.beginPath(); for (let k = 0; k <= 60; k++) { const u = k / 60, x = x0 + (x1p - x0) * u, y = wl - Math.sin(Math.PI * clamp((u - .3) / .4, 0, 1)) * hmax; k ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); g.restore();
