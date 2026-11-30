@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circuito Náutico Ceará</title>
+<meta name="description" content="O Circuito Náutico Ceará leva a moto aquática aos municípios cearenses. Veja como funciona, a história, as etapas que já aconteceram e a próxima data.">
+<meta property="og:title" content="Circuito Náutico Ceará">
+<meta property="og:description" content="Força, adrenalina e paixão pelas águas. Conheça o circuito de moto aquática do Ceará.">
+<meta property="og:image" content="img/fotos/e2-noite.webp">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="travado">
+
+<!-- ABERTURA: largada -->
+<div id="intro">
+  <div class="paineis" id="paineis">
+    <div class="painel p1"><i></i></div><div class="painel p2"><i></i></div><div class="painel p3"><i></i></div><div class="painel p4"><i></i></div>
+  </div>
+  <div class="intro-sombra"></div>
+  <div class="intro-centro">
+    <img class="intro-logo" id="intro-logo" src="img/logo.webp" alt="Circuito Náutico Ceará">
+    <p class="intro-frase" id="intro-frase">Força, adrenalina e paixão pelas águas</p>
+    <div class="semaforo" id="semaforo" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+    <button class="intro-entrar" id="entrar" type="button">Dar a largada</button>
+    <p class="intro-dica" id="intro-dica">Passe o mouse nas fotos</p>
+  </div>
+  <div class="intro-flash" id="flash"></div>
+</div>
+
+<header class="topo" id="topo">
+  <a href="#inicio" class="marca"><img src="img/logo.webp" alt="Circuito Náutico Ceará"></a>
+  <nav id="nav">
+    <a href="#circuito">O circuito</a><a href="#funciona">Como funciona</a><a href="#historia">História</a><a href="#galeria">Fotos</a><a href="#patrocinadores">Patrocinadores</a>
+  </nav>
+  <a class="btn peq" href="#proxima">Próxima etapa</a>
+</header>
+
+<main>
+<!-- INÍCIO -->
+<section id="inicio" class="hero">
+  <div class="hero-bg"></div>
+  <canvas id="cmar" class="mar"></canvas>
+  <div class="hero-conteudo">
+    <p class="olho">Moto aquática · Ceará</p>
+    <h1>Força,<br>adrenalina e<br><span>paixão pelas águas.</span></h1>
+    <p class="lead">O Circuito Náutico Ceará leva a moto aquática aos municípios cearenses. Esporte, lazer e entretenimento com entrada gratuita para a população.</p>
+    <div class="botoes"><a class="btn" href="#funciona">Como funciona</a><a class="btn vazado" href="#historia">Ver as etapas</a></div>
+    <div class="aviso"><i></i> Próxima etapa: nova data em breve</div>
+  </div>
+  <a class="rola" href="#circuito" aria-label="Descer"><span></span></a>
+</section>
+
+<!-- O CIRCUITO -->
+<section id="circuito" class="sobre">
+  <div class="faixa-onda"></div>
+  <div class="coluna">
+    <div class="texto rev">
+      <p class="olho">O circuito</p>
+      <h2>Uma lagoa vira palco.</h2>
+      <p>O objetivo é simples: levar o esporte da moto aquática aos municípios cearenses, com um evento seguro, organizado e de grande impacto para a população.</p>
+      <p>Lagoas, açudes e áreas apropriadas de cada cidade viram palco de esporte, lazer e entretenimento, reunindo pilotos, famílias, turistas e apaixonados pelo esporte náutico.</p>
+      <p class="forte">O circuito movimenta a economia local, fortalece o turismo, valoriza os espaços públicos e dá visibilidade ao município.</p>
+    </div>
+    <div class="numeros rev">
+      <div><b data-n="2">0</b><span>etapas realizadas</span></div>
+      <div><b data-n="3">0</b><span>modalidades</span></div>
+      <div><b data-n="3">0</b><span>categorias de potência</span></div>
+      <div><b>1º ao 3º</b><span>lugar premiado em cada categoria</span></div>
+    </div>
+  </div>
+  <div class="pilares rev">
+    <article><h3>Organização</h3><p>Evento com estrutura de largada, equipe em terra e na água e cuidado do início ao fim.</p></article>
+    <article><h3>Segurança</h3><p>Todas as provas acontecem em percurso demarcado, com pilotos equipados.</p></article>
+    <article><h3>Meio ambiente</h3><p>Respeito ao local onde a etapa acontece e à comunidade que vive ao redor.</p></article>
+    <article><h3>Comunidade</h3><p>Lazer gratuito para a população, com famílias reunidas na margem.</p></article>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="funciona" class="funciona">
+  <div class="sec-topo rev"><p class="olho">Como funciona</p><h2>Três modalidades.<br>Uma etapa.</h2><p class="sub">Escolha uma modalidade e veja como a prova acontece na água.</p></div>
+  <div class="mod-grade rev">
+    <div class="mod-tela"><canvas id="cmod"></canvas><div class="mod-legenda" id="mod-leg"></div></div>
+    <div class="mod-painel">
+      <div class="abas" id="abas">
+        <button class="aba on" data-m="circuito" type="button"><b>Circuito</b><small>velocidade e resistência</small></button>
+        <button class="aba" data-m="x1" type="button"><b>X1</b><small>disputa eliminatória</small></button>
+        <button class="aba" data-m="free" type="button"><b>Freestyle</b><small>manobras e acrobacias</small></button>
+      </div>
+      <div class="mod-texto" id="mod-texto"></div>
+    </div>
+  </div>
+  <div class="cat-bloco rev">
+    <h3>Categorias</h3>
+    <p class="sub">As competições são divididas por potência, para que pilotos de diferentes níveis e equipamentos possam participar.</p>
+    <div class="cats" id="cats">
+      <button class="cat on" type="button" data-hp="130"><span class="hp">130<small>HP</small></span><span class="medidor"><i style="--v:.43"></i></span><em>Entrada na competição</em></button>
+      <button class="cat" type="button" data-hp="170"><span class="hp">170<small>HP</small></span><span class="medidor"><i style="--v:.57"></i></span><em>Nível intermediário</em></button>
+      <button class="cat" type="button" data-hp="300"><span class="hp">300<small>HP</small></span><span class="medidor"><i style="--v:1"></i></span><em>Máxima potência</em></button>
+    </div>
+    <p class="premio">Premiação do <b>1º ao 3º lugar</b> em cada categoria.</p>
+  </div>
+</section>
+
+<!-- HISTÓRIA -->
+<section id="historia" class="historia">
+  <div class="sec-topo rev"><p class="olho">A história</p><h2>Como tudo começou.</h2><p class="sub">Da primeira largada em Maracanaú a um circuito que quer percorrer o Ceará.</p></div>
+  <div class="linha">
+    <div class="trilho"><i id="trilho-fill"></i></div>
+
+    <article class="marco rev" id="m1">
+      <div class="marco-ponto"><span>1</span></div>
+      <div class="marco-card">
+        <p class="olho">1ª etapa · Maracanaú</p>
+        <h3>1º Circuito Náutico de Maracanaú</h3>
+        <p>Tudo começou na lagoa de Maracanaú. Pilotos com camisa azul de bandeirada xadrez, o pórtico de largada montado na margem e a população reunida para ver as provas. Foi o primeiro passo de um projeto que nasceu para crescer.</p>
+        <ul class="fatos"><li>Primeiros campeões e troféus de participação</li><li>Famílias reunidas em um momento de lazer</li><li>Largada ao pôr do sol</li></ul>
+        <div class="mini-gal" data-gal="e1-campeoes,e1-largada,e1-noite,e1-maos"></div>
+      </div>
+    </article>
+
+    <article class="marco rev" id="m2">
+      <div class="marco-ponto"><span>2</span></div>
+      <div class="marco-card">
+        <p class="olho">2ª etapa · Maracanaú · 26 e 27 de setembro de 2026</p>
+        <h3>Nasce o Circuito Náutico Ceará</h3>
+        <p>A segunda etapa já saiu com a marca nova: o piloto de capacete verde-limão, a bandeira do Ceará e o número 59. O evento ganhou categorias de 130, 170 e 300 HP, premiação do 1º ao 3º lugar, apoio da Prefeitura de Maracanaú e novos patrocinadores.</p>
+        <ul class="fatos"><li>Três modalidades: Circuito, X1 e Freestyle</li><li>Pódio com troféu para os campeões de cada categoria</li><li>Público grande até a noite, com música e sorteios</li></ul>
+        <div class="mini-gal" data-gal="e2-podio,e2-largada,e2-noite,e2-maos"></div>
+      </div>
+    </article>
+
+    <article class="marco proximo rev" id="proxima">
+      <div class="marco-ponto"><span>3</span></div>
+      <div class="marco-card">
+        <p class="olho">Próxima etapa</p>
+        <h3>Nova data em breve.</h3>
+        <p>O circuito segue pelo Ceará. Assim que a próxima cidade e a data forem confirmadas, elas aparecem aqui. Em breve as inscrições de pilotos também abrem pelo site.</p>
+        <div class="proximo-acoes">
+          <a class="btn" id="zap" href="https://wa.me/5585992190532?text=Oi!%20Quero%20saber%20da%20pr%C3%B3xima%20etapa%20do%20Circuito%20N%C3%A1utico%20Cear%C3%A1." target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <span class="soon">Inscrições pelo site: em breve</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria" class="galeria">
+  <div class="sec-topo rev"><p class="olho">Fotos</p><h2>Direto da água e da margem.</h2><p class="sub">As fotos passam sozinhas. Arraste para o lado ou toque numa foto para ver maior.</p></div>
+  <div class="gal-etapas" id="gal-etapas"><button type="button" data-e="e2" class="on">2ª etapa</button><button type="button" data-e="e1">1ª etapa</button></div>
+  <div class="trilha" id="trilha"></div>
+</section>
+
+<!-- PATROCINADORES -->
+<section id="patrocinadores" class="patro">
+  <div class="sec-topo rev"><p class="olho">2ª etapa</p><h2>Quem fez a<br>2ª etapa acontecer.</h2><p class="sub">Marcas e empresas que apoiaram a etapa mais recente do circuito.</p></div>
+  <div class="patro-topo rev">
+    <div><span>Realização</span><b>Cacá Moto Náutica</b></div>
+    <div><span>Apoio</span><b>Prefeitura de Maracanaú</b></div>
+    <div><span>Motos</span><b>Sea-Doo</b></div>
+  </div>
+  <div class="patro-grade" id="patro"></div>
+</section>
+</main>
+
+<footer class="rodape">
+  <img src="img/logo.webp" alt="Circuito Náutico Ceará">
+  <div class="rod-txt"><b>Circuito Náutico Ceará</b><span>Levando esporte, turismo, entretenimento e desenvolvimento para os municípios do Ceará.</span></div>
+  <div class="rod-links"><a href="https://wa.me/5585992190532" target="_blank" rel="noopener">WhatsApp (85) 99219-0532</a><a href="#inicio">Voltar ao topo</a></div>
+</footer>
+
+<div class="lb" id="lb" aria-hidden="true"><button class="lb-x" id="lb-x" type="button" aria-label="Fechar">×</button><button class="lb-p" id="lb-p" type="button" aria-label="Anterior">‹</button><img id="lb-img" alt=""><button class="lb-n" id="lb-n" type="button" aria-label="Próxima">›</button><p id="lb-leg"></p></div>
+
+<div class="rio" id="rio" aria-hidden="true"><div class="rio-onda"></div><div class="rio-trilha" id="rio-trilha"></div><img class="rio-jet" id="rio-jet" src="img/mascote.webp" alt=""></div>
+<script src="assets.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
