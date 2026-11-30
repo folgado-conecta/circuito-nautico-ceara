@@ -222,3 +222,13 @@ body.pronto .topo{transform:none}
 .rio-jet{position:absolute;left:0;bottom:.5rem;height:3.4rem;width:auto;filter:drop-shadow(0 .3rem .4rem #0008);will-change:transform}
 @media (max-width:700px){.rio{height:3.8rem}.rio-jet{height:2.8rem}}
 @media (prefers-reduced-motion:reduce){.rio-onda{animation:none}}
+
+@media (max-width:700px){
+  .marco-card{padding:2.2rem 1.8rem}
+  .marco-card h3{font-size:3rem;margin:.4rem 0 1rem}
+  .marco-card>p{font-size:1.5rem;line-height:1.45}
+  .marco-card .fatos{gap:.6rem;margin-top:1.2rem}
+  .marco-card .fatos li{font-size:1.05rem;padding:.55rem 1.1rem;line-height:1.25}
+  .mini-gal{grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:1.2rem}
+  .mini-gal button{aspect-ratio:1/1}
+}
