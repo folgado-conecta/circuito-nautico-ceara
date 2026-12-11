@@ -26,9 +26,7 @@ Site do Circuito Náutico Ceará.
 
 ## O que falta
 
-- Comprar o domínio e criar o DNS.
-- Ligar o domínio no Pages e ativar o HTTPS.
-- No lançamento oficial: remover o `noindex` do `index.html` e liberar o `robots.txt`. Hoje o site está bloqueado para o Google de propósito.
+- Cadastrar o site no Google Search Console e pedir a indexação (o `noindex` foi removido e o `robots.txt` liberado no lançamento).
 - Confirmar o WhatsApp oficial.
 - Definir as datas das etapas e como serão as inscrições.
 - Obter com o organizador a autorização de imagem, o logo original e as fotos em alta resolução.
